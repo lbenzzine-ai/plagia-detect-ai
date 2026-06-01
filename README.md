@@ -3,7 +3,7 @@
 
 ---
 
-## What This Is
+## What This Is ?
 
 A working proof-of-concept for an academic integrity platform built around a specific customer problem: **Dr. Karen Hollis, Director of Academic Integrity at a mid-size university, spends more time explaining what her tools can't do than what they can.**
 
